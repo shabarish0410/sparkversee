@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+build/
+data/*.sqlite*
+*.db
+.env*.local
+.DS_Store
